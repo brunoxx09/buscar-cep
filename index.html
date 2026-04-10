@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Busca de CEP - Design Azul</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="cabecalho">
+        <h1>Busca de Endereço por CEP</h1>
+        <p>Digite o CEP e o sistema preencherá automaticamente.</p>
+      </header>
+
+      <main class="principal">
+        <div class="campo">
+          <label for="cep">CEP</label>
+          <input
+            type="text"
+            id="cep"
+            placeholder="Ex: 01001000"
+            maxlength="9"
+            required
+          />
+          <button type="button" class="botao-buscar" onclick="buscarCEP()">Buscar</button>
+        </div>
+
+        <div class="campo">
+          <label for="logradouro">Logradouro</label>
+          <input type="text" id="logradouro" disabled />
+        </div>
+
+        <div class="campo">
+          <label for="numero">Número</label>
+          <input type="text" id="numero" />
+        </div>
+
+        <div class="campo">
+          <label for="complemento">Complemento</label>
+          <input type="text" id="complemento" />
+        </div>
+
+        <div class="campo">
+          <label for="bairro">Bairro</label>
+          <input type="text" id="bairro" disabled />
+        </div>
+
+        <div class="campo">
+          <label for="cidade">Cidade</label>
+          <input type="text" id="cidade" disabled />
+        </div>
+
+        <div class="campo">
+          <label for="uf">UF</label>
+          <input type="text" id="uf" disabled maxlength="2" />
+        </div>
+      </main>
+
+      <footer class="rodape">
+        <p>© 2024 - Consulta de CEP | Design Azul</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <input id="cep">
+
+<button onclick="buscarCEP()">Buscar</button>
+  </body>
+</html>
